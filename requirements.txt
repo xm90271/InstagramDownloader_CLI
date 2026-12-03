@@ -1,0 +1,2 @@
+instagrapi>=3.2.24
+tqdm>=4.60

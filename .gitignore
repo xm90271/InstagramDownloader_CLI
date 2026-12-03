@@ -1,0 +1,13 @@
+# 憑證與登入快取（等同帳號登入憑證，絕對不要上傳）
+.env
+INSTAGRAMsettings.json
+
+# 下載的內容
+temp/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
